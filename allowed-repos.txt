@@ -1,0 +1,7 @@
+# Sandbox test of the allowlist (claude-pr-review branch allowlist-repos). Matches the bmu-personal stack.
+
+# Public sandbox.
+remillet/claude-pr-review-sandbox repo:remillet@777786/claude-pr-review-sandbox@1474634360
+
+# Private sandbox.
+remillet/claude-pr-review-sandbox-private repo:remillet@777786/claude-pr-review-sandbox-private@1474634437
